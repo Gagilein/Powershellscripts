@@ -93,3 +93,7 @@ Within an exclusion entry, separate multiple values with semicolons or commas. A
 - `CleanUpRepo.ps1` — cleanup implementation, preview, lock check, confirmation, and deletion.
 - `CleanUpRepo.props` — default preview detail level and exclusion settings.
 - `CleanUpRepo.md` — this documentation.
+
+## License
+
+MIT

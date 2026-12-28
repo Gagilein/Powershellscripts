@@ -1,0 +1,7 @@
+*
+!*/
+!Cleanup/
+!*.md
+!*.ps1
+!*.props
+!.gitignore

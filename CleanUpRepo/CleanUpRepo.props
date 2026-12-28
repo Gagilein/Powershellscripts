@@ -1,0 +1,44 @@
+<!--
+You can set permanent values -DetailLevel and for -Exclude here.
+For each repository, you can create a separate CleanUp.props file in the repository's root directory,
+or a global CleanUp.ps1 file in the script's location.
+These values are always applied, even if no parameters are passed when the CleanUp.ps1 script is run.
+
+regarding -DetailLevel:
+
+Summary:	
+
+Displays only the affected top-level folders or individual files along with the number of files in each (e.g., Directory/ (1,420 files), .vs/ (84 files)).
+
+Folder:
+
+Groups the files by direct subfolder (e.g., /Directory/src/bin/ (18 files))
+
+Full:
+
+Displays the items to be deleted individually down to the file, e.g., /Directory/src/file.cs
+
+
+regarding -Exclude:
+Separate multiple values with semicolons
+	
+<CleanUpExclude>*.suo;*.user</CleanUpExclude>
+
+or set each value on its own line
+
+<CleanUpExclude>*.suo</CleanUpExclude>
+<CleanUpExclude>*.user</CleanUpExclude>
+-->
+
+<Project>
+	
+	<!-- Settings of DetailLevel for CleanUp -->
+	<PropertyGroup>
+		<CleanUpDetailLevel>Full</CleanUpDetailLevel>
+	</PropertyGroup>
+	
+	<!-- Settings of Exclude (File extensions and directories -->
+	<PropertyGroup>
+		<CleanUpExclude>*.suo</CleanUpExclude>
+	</PropertyGroup>
+</Project>
